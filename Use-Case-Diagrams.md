@@ -9,8 +9,7 @@
 
   1.5 Update Staff Discount 
 
-[DIAGRAM]
-
+  ![ManageStock](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Managestock.drawio.svg)
 # 2. Manage Treatments 
 
 # 3. Daily Sales
