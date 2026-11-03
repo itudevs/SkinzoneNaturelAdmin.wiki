@@ -1,18 +1,24 @@
-# Manage Stock 
-  1.Addition/Removal of Product
+# 1. Manage Stock 
+  1.1 Addition/Removal of Product
 
-  2.Removal of Product
+  1.2 Removal of Product
 
-  3.Update Stock Number 
+  1.3 Update Stock Number 
 
-  4.Update Price Per Item
+  1.4 Update Price Per Item
 
-  5.Update Staff Discount 
+  1.5 Update Staff Discount 
 
 [DIAGRAM]
 
-# Manage Treatments 
+# 2. Manage Treatments 
 
-# Daily Sales
+# 3. Daily Sales
 
-# Expenditures 
+# 4. Expenditures 
+
+# 5. Client Management
+
+# 6. Expenditure Management 
+
+# 7. Reports and Analytics 
