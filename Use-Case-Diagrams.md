@@ -4,7 +4,7 @@
 # 2. Manage Treatments 
   ![ManageTreatments](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Managetreatments.drawio.svg)
 # 3. Daily Sales
-
+  ![DailySales](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/DailySales.drawio.svg)
 # 4. Expenditures 
 
 # 5. Client Management
