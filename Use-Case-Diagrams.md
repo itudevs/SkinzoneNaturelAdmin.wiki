@@ -1,13 +1,4 @@
 # 1. Manage Stock 
-  1.1 Addition/Removal of Product
-
-  1.2 Removal of Product
-
-  1.3 Update Stock Number 
-
-  1.4 Update Price Per Item
-
-  1.5 Update Staff Discount 
 
   ![ManageStock](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Managestock.drawio.svg)
 # 2. Manage Treatments 
