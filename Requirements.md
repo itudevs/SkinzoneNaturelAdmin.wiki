@@ -57,7 +57,6 @@ The system shall:
 2. Allow authorised users to remove existing expenditure records.
 3. Allow users to categorise each expenditure.
 4. Record the month in which an expenditure was incurred or received.
-5. Allow users to optionally specify the date on which an expenditure was received.
 
 ## 1.5 Client Management
 
