@@ -6,7 +6,7 @@
 # 3. Daily Sales
   ![DailySales](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/DailySales.drawio.svg)
 # 4. Expenditures 
-
+  ![Expenditures](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Expenditures.drawio.svg)
 # 5. Client Management
 
 # 6. Expenditure Management 
