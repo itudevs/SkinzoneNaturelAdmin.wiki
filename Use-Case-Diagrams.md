@@ -8,7 +8,6 @@
 # 4. Expenditures 
   ![Expenditures](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Expenditures.drawio.svg)
 # 5. Client Management
+   ![ClientManagement](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/ClientManagement.drawio.svg)
 
-# 6. Expenditure Management 
-
-# 7. Reports and Analytics 
+# 6. Reports and Analytics 
