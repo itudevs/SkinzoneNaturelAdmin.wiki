@@ -59,10 +59,11 @@ The system shall:
 4. Record the month in which an expenditure was incurred or received.
 
 ## 1.5 Client Management
-
-1. Maintain client information, including names and contact details.
-2. Allow users to view a client's previous transactions.
-3. Allow users to update existing client information.
+1. Allow users to log in
+2. Allow users to log out
+3. Maintain client information, including names and contact details.
+4. Allow users to view a client's previous transactions.
+5. Allow users to update existing client information.
 
 ## 1.6 Expenditure Management
 
