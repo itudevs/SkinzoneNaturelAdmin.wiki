@@ -11,3 +11,4 @@
    ![ClientManagement](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/ClientManagement.drawio.svg)
 
 # 6. Reports and Analytics 
+  ![Reports](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Reports%26Analytics.drawio.svg)
