@@ -1,6 +1,6 @@
 # 1. Manage Stock 
 
-  ![ManageStock](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Managestock.drawio.svg)
+  ![ManageStock](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/ManageStock.drawio.svg)
 # 2. Manage Treatments 
   ![ManageTreatments](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Managetreatments.drawio.svg)
 # 3. Daily Sales
