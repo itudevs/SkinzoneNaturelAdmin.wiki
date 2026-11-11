@@ -6,3 +6,5 @@
   ![ManageTreatment](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Activity%20Diagrams/ManageTreatment.drawio.svg)
 # Daily Sales 
    ![DailySales](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Activity%20Diagrams/DailySales.drawio.svg)
+# Expenditures 
+   ![Expenditures](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/Activity%20Diagrams/Expenditures.drawio.svg)
