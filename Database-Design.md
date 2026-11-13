@@ -1,0 +1,1 @@
+ ![DatabaseDesign](https://github.com/itudevs/SkinzoneNaturelAdmin/blob/main/Documentation/DatabaseDesign.drawio.svg)
